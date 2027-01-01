@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 781 850 669" width="850" height="669">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }
+  </style>
+  <rect x="15" y="781" width="850" height="669" fill="#ffffff" />
+  <rect x="16" y="782" width="848" height="667.2" rx="6" fill="none" stroke="#d0d7de" />
+  <text x="32" y="808" font-size="14" fill="#1f2328" font-weight="600">Experience</text>
+  <text x="848" y="808" font-size="12" fill="#59636e" text-anchor="end">git log --graph</text>
+  <path d="M64 820V1433.2" stroke="#59636e" stroke-width="2" fill="none" />
+  <path d="M64 842C64 828 82 834 82 820V820" stroke="#191919" stroke-width="5" fill="none" />
+  <path d="M64 842C64 828 82 834 82 820V820" stroke="#d4ff37" stroke-width="3" fill="none" />
+  <path d="M64 1053.6C64 1039.6 118 1045.6 118 1031.6V861.2C118 843.2 64 857.2 64 845.2" stroke="#7b2d8e" stroke-width="2" fill="none" />
+  <path d="M64 965.2C64 951.2 82 957.2 82 943.2V918C82 900 64 914 64 902" stroke="#0f238c" stroke-width="2" fill="none" />
+  <path d="M64 1155.2C64 1141.2 34 1147.2 34 1133.2V886.4C34 868.4 64 882.4 64 870.4" stroke="#e40615" stroke-width="2" fill="none" />
+  <path d="M64 1177.2C64 1163.2 82 1169.2 82 1155.2V1000.4C82 982.4 64 996.4 64 984.4" stroke="#22807d" stroke-width="2" fill="none" />
+  <path d="M64 1078.8C64 1064.8 100 1070.8 100 1056.8V1022.4C100 1004.4 64 1018.4 64 1006.4" stroke="#e40615" stroke-width="2" fill="none" />
+  <path d="M64 1272.4C64 1258.4 82 1264.4 82 1250.4V1244.4C82 1226.4 64 1240.4 64 1228.4" stroke="#d4520f" stroke-width="2" fill="none" />
+  <path d="M64 1425.2C64 1411.2 82 1417.2 82 1403.2V1326.8C82 1308.8 64 1322.8 64 1310.8" stroke="#4b607d" stroke-width="2" fill="none" />
+  <circle cx="82" cy="820" r="6.5" fill="#191919" />
+  <circle cx="82" cy="820" r="4.5" fill="#d4ff37" stroke="#d4ff37" stroke-width="2" />
+  <text x="146" y="824" font-size="12" fill="#59636e" class="m">Sep 2026</text>
+  <rect x="224" y="810" width="92" height="20" rx="10" fill="#d4ff37" />
+  <text x="270" y="824" font-size="11" fill="#191918" class="m" text-anchor="middle">HEAD -&gt; main</text>
+  <text x="326" y="824" font-size="14" fill="#1f2328">Start as Data &amp; AI Specialist at UTURN</text>
+  <circle cx="64" cy="845.2" r="4.5" fill="#ffffff" stroke="#7b2d8e" stroke-width="2" />
+  <text x="146" y="849.2" font-size="12" fill="#59636e" class="m">Aug 2026</text>
+  <circle cx="64" cy="870.4" r="4.5" fill="#ffffff" stroke="#e40615" stroke-width="2" />
+  <text x="146" y="874.4" font-size="12" fill="#59636e" class="m">2026</text>
+  <circle cx="64" cy="902" r="4.5" fill="#ffffff" stroke="#0f238c" stroke-width="2" />
+  <text x="146" y="906" font-size="12" fill="#59636e" class="m">Apr 2026</text>
+  <circle cx="82" cy="943.2" r="4.5" fill="#0f238c" stroke="#0f238c" stroke-width="2" />
+  <text x="146" y="947.2" font-size="12" fill="#59636e" class="m">Oct 2025</text>
+  <text x="224" y="947.2" font-size="14" fill="#1f2328">Start Software Engineer internship at ASML</text>
+  <circle cx="64" cy="984.4" r="4.5" fill="#ffffff" stroke="#22807d" stroke-width="2" />
+  <text x="146" y="988.4" font-size="12" fill="#59636e" class="m">Apr 2025</text>
+  <circle cx="64" cy="1006.4" r="4.5" fill="#ffffff" stroke="#e40615" stroke-width="2" />
+  <text x="146" y="1010.4" font-size="12" fill="#59636e" class="m">Apr 2025</text>
+  <circle cx="118" cy="1031.6" r="4.5" fill="#7b2d8e" stroke="#7b2d8e" stroke-width="2" />
+  <text x="146" y="1035.6" font-size="12" fill="#59636e" class="m">Mar 2025</text>
+  <text x="224" y="1035.6" font-size="14" fill="#1f2328">Start as Data Analyst at Thirona (medical imaging)</text>
+  <circle cx="100" cy="1056.8" r="4.5" fill="#e40615" stroke="#e40615" stroke-width="2" />
+  <text x="146" y="1060.8" font-size="12" fill="#59636e" class="m">Feb 2025</text>
+  <text x="224" y="1060.8" font-size="14" fill="#1f2328">Assist organizing a course at Radboud</text>
+  <circle cx="34" cy="1133.2" r="4.5" fill="#e40615" stroke="#e40615" stroke-width="2" />
+  <text x="146" y="1137.2" font-size="12" fill="#59636e" class="m">2023</text>
+  <text x="224" y="1137.2" font-size="14" fill="#1f2328">Start BSc Artificial Intelligence at Radboud</text>
+  <circle cx="82" cy="1155.2" r="4.5" fill="#22807d" stroke="#22807d" stroke-width="2" />
+  <text x="146" y="1159.2" font-size="12" fill="#59636e" class="m">Sep 2023</text>
+  <text x="224" y="1159.2" font-size="14" fill="#1f2328">Start as Technical Support Specialist at Amplixs</text>
+  <circle cx="64" cy="1228.4" r="4.5" fill="#ffffff" stroke="#d4520f" stroke-width="2" />
+  <text x="146" y="1232.4" font-size="12" fill="#59636e" class="m">May 2022</text>
+  <circle cx="82" cy="1250.4" r="4.5" fill="#d4520f" stroke="#d4520f" stroke-width="2" />
+  <text x="146" y="1254.4" font-size="12" fill="#59636e" class="m">May 2022</text>
+  <text x="224" y="1254.4" font-size="14" fill="#1f2328">Data Analyst internship at Ennatuurlijk</text>
+  <circle cx="64" cy="1310.8" r="4.5" fill="#ffffff" stroke="#4b607d" stroke-width="2" />
+  <text x="146" y="1314.8" font-size="12" fill="#59636e" class="m">May 2021</text>
+  <circle cx="82" cy="1403.2" r="4.5" fill="#4b607d" stroke="#4b607d" stroke-width="2" />
+  <text x="146" y="1407.2" font-size="12" fill="#59636e" class="m">Jul 2019</text>
+  <text x="224" y="1407.2" font-size="14" fill="#1f2328">Start as DevOps Engineer and Web Developer at Velox</text>
+</svg>

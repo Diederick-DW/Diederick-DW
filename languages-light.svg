@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 597 850 170" width="850" height="170">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .up { animation: up .6s ease-out both; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } }
+    @media (prefers-reduced-motion: reduce) { .up { animation: none; } }
+  </style>
+  <rect x="15" y="597" width="850" height="170" fill="#ffffff" />
+  <rect x="16" y="598" width="848" height="168" rx="6" fill="none" stroke="#d0d7de" />
+  <text x="32" y="624" font-size="14" fill="#1f2328" font-weight="600">Languages</text>
+  <text x="848" y="624" font-size="12" fill="#59636e" text-anchor="end">proficiency</text>
+  <polygon points="38,730 68,716 98,730 68,744" fill="#ebedf0" />
+  <polygon points="46,654 68,644 90,654 68,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0s">
+    <polygon points="46,718 68,728 68,740 46,730" fill="#0f8f84" />
+    <polygon points="68,728 90,718 90,730 68,740" fill="#14a89c" />
+    <polygon points="46,718 68,708 90,718 68,728" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.1s">
+    <polygon points="46,702 68,712 68,724 46,714" fill="#0f8f84" />
+    <polygon points="68,712 90,702 90,714 68,724" fill="#14a89c" />
+    <polygon points="46,702 68,692 90,702 68,712" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.2s">
+    <polygon points="46,686 68,696 68,708 46,698" fill="#0f8f84" />
+    <polygon points="68,696 90,686 90,698 68,708" fill="#14a89c" />
+    <polygon points="46,686 68,676 90,686 68,696" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.4s">
+    <polygon points="46,670 68,680 68,692 46,682" fill="#0f8f84" />
+    <polygon points="68,680 90,670 90,682 68,692" fill="#14a89c" />
+    <polygon points="46,670 68,660 90,670 68,680" fill="#0a5c55" />
+  </g>
+  <text x="68" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">Python</text>
+  <polygon points="145,730 175,716 205,730 175,744" fill="#ebedf0" />
+  <polygon points="153,670 175,660 197,670 175,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="153,654 175,644 197,654 175,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.1s">
+    <polygon points="153,718 175,728 175,740 153,730" fill="#0f8f84" />
+    <polygon points="175,728 197,718 197,730 175,740" fill="#14a89c" />
+    <polygon points="153,718 175,708 197,718 175,728" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.2s">
+    <polygon points="153,702 175,712 175,724 153,714" fill="#0f8f84" />
+    <polygon points="175,712 197,702 197,714 175,724" fill="#14a89c" />
+    <polygon points="153,702 175,692 197,702 175,712" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.3s">
+    <polygon points="153,686 175,696 175,708 153,698" fill="#0f8f84" />
+    <polygon points="175,696 197,686 197,698 175,708" fill="#14a89c" />
+    <polygon points="153,686 175,676 197,686 175,696" fill="#0a5c55" />
+  </g>
+  <text x="175" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">C++</text>
+  <polygon points="252,730 282,716 312,730 282,744" fill="#ebedf0" />
+  <polygon points="260,670 282,660 304,670 282,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="260,654 282,644 304,654 282,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.2s">
+    <polygon points="260,718 282,728 282,740 260,730" fill="#0f8f84" />
+    <polygon points="282,728 304,718 304,730 282,740" fill="#14a89c" />
+    <polygon points="260,718 282,708 304,718 282,728" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.3s">
+    <polygon points="260,702 282,712 282,724 260,714" fill="#0f8f84" />
+    <polygon points="282,712 304,702 304,714 282,724" fill="#14a89c" />
+    <polygon points="260,702 282,692 304,702 282,712" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.4s">
+    <polygon points="260,686 282,696 282,708 260,698" fill="#0f8f84" />
+    <polygon points="282,696 304,686 304,698 282,708" fill="#14a89c" />
+    <polygon points="260,686 282,676 304,686 282,696" fill="#0a5c55" />
+  </g>
+  <text x="282" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">Jinja2</text>
+  <polygon points="359,730 389,716 419,730 389,744" fill="#ebedf0" />
+  <polygon points="367,686 389,676 411,686 389,696" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="367,670 389,660 411,670 389,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="367,654 389,644 411,654 389,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.2s">
+    <polygon points="367,718 389,728 389,740 367,730" fill="#0f8f84" />
+    <polygon points="389,728 411,718 411,730 389,740" fill="#14a89c" />
+    <polygon points="367,718 389,708 411,718 389,728" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.4s">
+    <polygon points="367,702 389,712 389,724 367,714" fill="#0f8f84" />
+    <polygon points="389,712 411,702 411,714 389,724" fill="#14a89c" />
+    <polygon points="367,702 389,692 411,702 389,712" fill="#0a5c55" />
+  </g>
+  <text x="389" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">SQL</text>
+  <polygon points="466,730 496,716 526,730 496,744" fill="#ebedf0" />
+  <polygon points="474,686 496,676 518,686 496,696" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="474,670 496,660 518,670 496,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="474,654 496,644 518,654 496,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.3s">
+    <polygon points="474,718 496,728 496,740 474,730" fill="#0f8f84" />
+    <polygon points="496,728 518,718 518,730 496,740" fill="#14a89c" />
+    <polygon points="474,718 496,708 518,718 496,728" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.4s">
+    <polygon points="474,702 496,712 496,724 474,714" fill="#0f8f84" />
+    <polygon points="496,712 518,702 518,714 496,724" fill="#14a89c" />
+    <polygon points="474,702 496,692 518,702 496,712" fill="#0a5c55" />
+  </g>
+  <text x="496" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">HTML</text>
+  <polygon points="573,730 603,716 633,730 603,744" fill="#ebedf0" />
+  <polygon points="581,686 603,676 625,686 603,696" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="581,670 603,660 625,670 603,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="581,654 603,644 625,654 603,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.4s">
+    <polygon points="581,718 603,728 603,740 581,730" fill="#0f8f84" />
+    <polygon points="603,728 625,718 625,730 603,740" fill="#14a89c" />
+    <polygon points="581,718 603,708 625,718 603,728" fill="#0a5c55" />
+  </g>
+  <g class="up" style="animation-delay:0.5s">
+    <polygon points="581,702 603,712 603,724 581,714" fill="#0f8f84" />
+    <polygon points="603,712 625,702 625,714 603,724" fill="#14a89c" />
+    <polygon points="581,702 603,692 625,702 603,712" fill="#0a5c55" />
+  </g>
+  <text x="603" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">CSS</text>
+  <polygon points="680,730 710,716 740,730 710,744" fill="#ebedf0" />
+  <polygon points="688,702 710,692 732,702 710,712" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="688,686 710,676 732,686 710,696" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="688,670 710,660 732,670 710,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="688,654 710,644 732,654 710,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.5s">
+    <polygon points="688,718 710,728 710,740 688,730" fill="#0f8f84" />
+    <polygon points="710,728 732,718 732,730 710,740" fill="#14a89c" />
+    <polygon points="688,718 710,708 732,718 710,728" fill="#0a5c55" />
+  </g>
+  <text x="710" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">Rust</text>
+  <polygon points="787,730 817,716 847,730 817,744" fill="#ebedf0" />
+  <polygon points="795,702 817,692 839,702 817,712" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="795,686 817,676 839,686 817,696" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="795,670 817,660 839,670 817,680" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <polygon points="795,654 817,644 839,654 817,664" fill="none" stroke="#d0d7de" stroke-dasharray="3 3" />
+  <g class="up" style="animation-delay:0.6s">
+    <polygon points="795,718 817,728 817,740 795,730" fill="#0f8f84" />
+    <polygon points="817,728 839,718 839,730 817,740" fill="#14a89c" />
+    <polygon points="795,718 817,708 839,718 817,728" fill="#0a5c55" />
+  </g>
+  <text x="817" y="757" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">Swift</text>
+</svg>
